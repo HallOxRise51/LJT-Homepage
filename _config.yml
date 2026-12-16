@@ -67,3 +67,14 @@ defaults:
       author_profile: true
       share: true
       comments: true
+
+read_more                : "disabled"
+markdown: kramdown
+highlighter: rouge
+lsi: false
+sass:
+  sass_dir: _sass
+  style: compressed
+permalink: /:categories/:title/
+timezone: Etc/UTC
+talkmap_link             : false
