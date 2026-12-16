@@ -1,6 +1,18 @@
-title: "Junteng Liu - Academic Homepage"
-name: "Junteng Liu"
-description: "Junteng Liu's academic homepage"
-url: https://halloxrise51.github.io
-baseurl: "/LJT-Homepage"
-repository: "HallOxRise51/LJT-Homepage"
+# Basic Site Settings
+locale                   : "en-US"
+site_theme               : "default"
+title                    : "Junteng Liu - Academic Homepage"
+title_separator          : "-"
+name                     : &name "Junteng Liu"
+description              : &description "Junteng Liu's academic homepage"
+url                      : https://halloxrise51.github.io
+baseurl                  : "/LJT-Homepage"
+repository               : "HallOxRise51/LJT-Homepage"
+
+author:
+  avatar           : "profile.png"
+  name             : "Junteng Liu"
+  bio              : "First-year PhD candidate at HKUST NLP Group"
+  location         : "Hong Kong"
+  employer         : "Hong Kong University of Science and Technology"
+  email            : "jliugi@connect.ust.hk"
